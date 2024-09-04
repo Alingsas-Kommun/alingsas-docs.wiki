@@ -13,7 +13,7 @@ Följ dessa steg för att anpassa sidfoten i Municipio:
 
 I "Primär Sidfot"-sektionen kan du ändra följande inställningar, som visas bild nedan:
 
-![[sidfot-settings-2.png]]
+![[images/sidfot-settings-2.png]]
 
 - **Stil för sidfot**: Välj "Kolumner" från rullgardinsmenyn.
 - **Luft**: Justera med skjutreglaget (satt till 6 i exemplet).
@@ -32,7 +32,7 @@ Efter att ha sparat inställningarna:
 2. Navigera till "Utseende" -> "Widgetar".
 3. Du kommer att se widgetområden som "Sidfot (1)", "Sidfot (2)", och "Sidfot (3)" osv, som visas i bild nedan:
    
-   ![[Sidfot-widgets.png|500]]
+   ![[images/Sidfot-widgets.png|500]]
 
 4. Klicka på "+" ikonen i varje widgetområde för att lägga till innehåll:
 	- Lägg till rubriker, text, eller andra Gutenberg-block efter behov.
