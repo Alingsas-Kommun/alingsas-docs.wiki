@@ -47,4 +47,4 @@ Som inloggad, besök startsidan där modulen ligger och hovra över den. Klicka 
 
 - När du är klar med dina ändringar, se till att klicka på "Spara" eller "Uppdatera" (beroende på din WordPress-version) för att publicera ändringarna.
 
-==Consid kommentar== : Vi gjorde om denna till en scriptmodul och använd shortcoden i widgeten i stället. Detta på grund utav att WordPress lägger till `<br>` och `<p>` taggar som gör det svårt att arbeta med HTML rakt i Shortcode widget.
+`Consid kommentar: Vi gjorde om denna till en scriptmodul och använd shortcoden i widgeten i stället. Detta på grund utav att WordPress lägger till `<br>`och`<p>` taggar som gör det svårt att arbeta med HTML rakt i Shortcode widget.`
