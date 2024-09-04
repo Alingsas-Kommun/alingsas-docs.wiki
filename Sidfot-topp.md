@@ -7,12 +7,6 @@
 3. Klicka på "Redigera Script".
 4. Hitta och klicka på "Sidfot topp" för att redigera allt innehåll.
 
-Shortcode som genereras av Modularity:<br>
-[[images/sidfot-topp-modularity-shortcode.png]]
-
-används genom Shortcode widget under Utseende -> Widgetar -> Sidfot topp:<br>
-[[images/sidfot-topp-widget.png]]
-
 #### Alternativ:
 
 Som inloggad, besök startsidan där modulen ligger och hovra över den. Klicka på "redigera modul".
@@ -36,6 +30,18 @@ Som inloggad, besök startsidan där modulen ligger och hovra över den. Klicka 
 
    Exempel:
    `<img src="DIN_NYA_URL_HÄR" alt="Beskrivande text för din nya bild">`
+
+## Hur Sidfott Topp skrivs ut
+
+1. Shortcode som genereras av Modularity<br>
+   (Modularity -> Redigera Script -> Sidfot Topp)
+
+[[images/sidfot-topp-modularity-shortcode.png]]
+
+2. Används genom Shortcode widget<br>
+   (Utseende -> Widgetar -> Sidfot topp)
+
+[[images/sidfot-topp-widget.png]]
 
 ## Spara ändringar
 
