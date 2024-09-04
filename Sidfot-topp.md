@@ -7,10 +7,10 @@
 3. Klicka på "Redigera Script".
 4. Hitta och klicka på "Sidfot topp" för att redigera allt innehåll.
 
-Shortcode som genereras av Modularity:
+Shortcode som genereras av Modularity:<br>
 [[images/sidfot-topp-modularity-shortcode.png]]
 
-används genom Shortcode widget under Utseende -> Widgetar -> Sidfot topp
+används genom Shortcode widget under Utseende -> Widgetar -> Sidfot topp:<br>
 [[images/sidfot-topp-widget.png]]
 
 #### Alternativ:
