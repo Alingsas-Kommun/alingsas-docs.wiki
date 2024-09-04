@@ -34,12 +34,12 @@ Som inloggad, besök startsidan där modulen ligger och hovra över den. Klicka 
 ## Hur Sidfott Topp skrivs ut
 
 1. Shortcode som genereras av Modularity<br>
-   (Modularity -> Redigera Script -> Sidfot Topp)
+   ("Modularity" -> "Redigera Script" -> "Sidfot Topp")
 
 [[images/sidfot-topp-modularity-shortcode.png]]
 
 2. Används genom Shortcode widget<br>
-   (Utseende -> Widgetar -> Sidfot topp)
+   ("Utseende" -> "Widgetar" -> "Sidfot topp")
 
 [[images/sidfot-topp-widget.png]]
 
