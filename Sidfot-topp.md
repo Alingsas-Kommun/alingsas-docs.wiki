@@ -31,7 +31,7 @@ Som inloggad, besök startsidan där modulen ligger och hovra över den. Klicka 
    Exempel:
    `<img src="DIN_NYA_URL_HÄR" alt="Beskrivande text för din nya bild">`
 
-## Hur Sidfott Topp skrivs ut
+## Hur Sidfot Topp skrivs ut
 
 1. Shortcode som genereras av Modularity<br>
    ("Modularity" -> "Redigera Script" -> "Sidfot Topp")
