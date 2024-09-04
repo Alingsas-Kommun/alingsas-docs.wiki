@@ -26,7 +26,7 @@ Som inloggad, besök startsidan där modulen ligger och hovra över den. Klicka 
 
    - Klicka på den uppladdade bilden i mediabiblioteket för att öppna detaljvyn.
    - I fälten till höger, hitta "Fil-URL".
-   - Kopiera denna URL och klistra in den i src attributet på img taggen.
+   - Kopiera denna URL och klistra in den i `src` attributet på `<img>` taggen som du hittar i koden under "Modularity" -> "Redigera Script" -> "Sidfot Topp".
 
    Exempel:
    `<img src="DIN_NYA_URL_HÄR" alt="Beskrivande text för din nya bild">`
